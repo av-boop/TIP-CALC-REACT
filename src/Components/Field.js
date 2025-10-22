@@ -5,7 +5,7 @@ function Field(props) {
     
     <div className='fieldWrapper'>
 
-        <div className='textDiv'>{props.inputText}</div>
+        <div className='contentDiv'>{props.inputText}</div>
         <div className='inputDiv'>{props.inputEle}</div>
 
     </div>
